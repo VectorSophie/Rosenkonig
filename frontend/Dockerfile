@@ -1,5 +1,5 @@
 # Stage 1: Build the Svelte app
-FROM node:20-slim AS builder
+FROM node:24-slim AS builder
 
 WORKDIR /app
 
